@@ -1,0 +1,16 @@
+[
+ [
+  {"review_text": "The battery life is amazing and the screen is bright", "review_rating": ["5"]},
+  {"review_text": "Camera quality is poor and charging is slow", "review_rating": ["2"]},
+  {"review_text": "The phone performance is very fast and smooth", "review_rating": ["5"]},
+  {"review_text": "The battery drains quickly but the screen is beautiful", "review_rating": ["3"]},
+  {"review_text": "Very good camera and great battery life", "review_rating": ["5"]}
+ ],
+ [
+  {"review_text": "The laptop keyboard is comfortable and the screen is sharp", "review_rating": ["4"]},
+  {"review_text": "Battery is terrible and the device heats up quickly", "review_rating": ["1"]},
+  {"review_text": "Excellent performance and very fast processor", "review_rating": ["5"]},
+  {"review_text": "The design is beautiful but the battery is weak", "review_rating": ["3"]},
+  {"review_text": "Great display and good build quality", "review_rating": ["4"]}
+ ]
+]
